@@ -1,0 +1,59 @@
+html {
+  background-color: rgb(250, 255, 255);
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+textarea {
+  font-family: Arial, sans-serif;
+  height: 80px;
+  margin-bottom: 25px;
+  font-size: 80px;
+  resize: none;
+  overflow: hidden;
+  width: 100%;
+  pointer-events: none;
+}
+
+.calculadora {
+  background-color: rgb(22, 73, 167);
+  border-radius: 16px;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  width: 1000px;
+  margin: auto;
+  gap: 25px;
+}
+
+.numeros {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 10px 0;
+  justify-content: space-between;
+}
+button {
+  cursor: pointer;
+  background-color: rgb(143, 214, 255);
+  width: 24%;
+  height: 160px;
+  border-radius: 32px;
+  font-size: 100px;
+  font-weight: bold;
+}
+
+.operador {
+  background-color: rgb(51, 155, 196);
+}
+
+.resultado {
+  background-color: rgb(72, 255, 72);
+}
+.apagar {
+  background-color: rgb(245, 72, 72);
+}
